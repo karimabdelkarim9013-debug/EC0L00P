@@ -1,0 +1,2301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/png" href="eco.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>EcoLoop | Circular Campus</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- =========================
+       LOGIN
+  ========================== -->
+
+  <section class="login-screen" id="loginScreen">
+
+    <div class="login-brand">
+      <div class="logo-mark">
+    <img src="eco.png" alt="EcoLoop Logo">
+</div>
+
+      <div>
+        <div class="brand-name">
+          Eco<span>Loop</span>
+        </div>
+
+        <div class="brand-subtitle">
+          CIRCULAR CAMPUS SYSTEM
+        </div>
+      </div>
+    </div>
+
+
+    <div class="login-card">
+
+      <div class="eyebrow">
+        STUDENT PORTAL
+      </div>
+
+      <h1>
+        Welcome back.
+      </h1>
+
+      <p class="login-description">
+        Turn your daily actions into measurable environmental impact.
+      </p>
+
+
+      <div class="form-group">
+
+        <label for="email">
+          Email
+        </label>
+
+        <input
+          id="email"
+          type="email"
+          placeholder="student@university.edu"
+          value="KarimabdelkarimCEO@ecoloop.demo"
+        >
+
+      </div>
+
+
+      <div class="form-group">
+
+        <label for="password">
+          Password
+        </label>
+
+        <input
+          id="password"
+          type="password"
+          placeholder="••••••••"
+          value="ecoloop"
+        >
+
+      </div>
+
+
+      <button
+        class="btn btn-primary btn-full"
+        id="loginButton"
+      >
+        Sign in to EcoLoop
+      </button>
+
+
+      <div class="demo-box">
+
+        <strong>
+          Demo access
+        </strong>
+
+        <span>
+          Use any email and password for the prototype.
+        </span>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =========================
+       APPLICATION
+  ========================== -->
+
+  <div class="app hidden" id="app">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar" id="sidebar">
+
+      <div class="sidebar-logo">
+
+        <div class="logo-mark">
+    <img src="eco.png" alt="EcoLoop Logo">
+</div>
+
+        <div class="brand-name">
+          Eco<span>Loop</span>
+        </div>
+
+      </div>
+
+
+      <div class="menu-title">
+        WORKSPACE
+      </div>
+
+
+      <nav>
+
+        <button
+          class="nav-item active"
+          data-page="dashboard"
+        >
+          <span>⌂</span>
+          Dashboard
+        </button>
+
+
+        <button
+          class="nav-item"
+          data-page="collection"
+        >
+          <span>♻</span>
+          Collection
+        </button>
+
+
+        <button
+          class="nav-item"
+          data-page="ai"
+        >
+          <span>✦</span>
+          AI Classifier
+        </button>
+
+
+        <button
+          class="nav-item"
+          data-page="team"
+        >
+          <span>♟</span>
+          My Team
+        </button>
+
+
+        <button
+          class="nav-item"
+          data-page="leaderboard"
+        >
+          <span>🏆</span>
+          Leaderboard
+        </button>
+
+      </nav>
+
+
+      <div class="menu-title">
+        SYSTEM
+      </div>
+
+
+      <nav>
+
+        <button
+          class="nav-item"
+          data-page="process"
+        >
+          <span>↻</span>
+          Circular Process
+        </button>
+
+
+        <button
+          class="nav-item"
+          data-page="impact"
+        >
+          <span>◈</span>
+          Impact
+        </button>
+
+
+        <button
+          class="nav-item"
+          data-page="admin"
+        >
+          <span>▣</span>
+          Admin Demo
+        </button>
+
+      </nav>
+
+
+      <div class="sidebar-bottom">
+
+        <div class="user-mini">
+
+          <div class="avatar">
+            K
+          </div>
+
+          <div>
+            <strong>
+              Karim
+            </strong>
+
+            <small>
+              Student
+            </small>
+          </div>
+
+        </div>
+
+
+        <button
+          class="logout"
+          id="logoutButton"
+        >
+          Log out
+        </button>
+
+      </div>
+
+    </aside>
+
+
+
+    <!-- MAIN -->
+
+    <main class="main">
+
+      <!-- TOPBAR -->
+
+      <header class="topbar">
+
+        <button
+          class="mobile-menu"
+          id="mobileMenu"
+        >
+          ☰
+        </button>
+
+
+        <div class="search">
+
+          <span>
+            ⌕
+          </span>
+
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="Search EcoLoop..."
+          >
+
+        </div>
+
+
+        <div class="top-right">
+
+          <button
+            class="notification"
+            id="notification"
+          >
+            ♢
+            <i></i>
+          </button>
+
+
+          <div class="profile">
+
+            <div class="avatar">
+              K
+            </div>
+
+            <div class="profile-info">
+
+              <strong>
+                Karim Abdelkarim
+              </strong>
+
+              <small>
+                EcoLoop Member
+              </small>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </header>
+
+
+
+      <!-- PAGE CONTAINER -->
+
+      <div class="content">
+
+
+        <!-- =========================
+             DASHBOARD
+        ========================== -->
+
+        <section
+          class="page active"
+          id="dashboard"
+        >
+
+          <div class="page-header">
+
+            <div>
+
+              <div class="eyebrow">
+                THURSDAY, AUGUST 20
+              </div>
+
+              <h1>
+                Good afternoon, Karim.
+              </h1>
+
+              <p>
+                Your actions are creating measurable impact.
+              </p>
+
+            </div>
+
+
+            <button
+              class="btn btn-primary"
+              data-page-link="collection"
+            >
+              + Record collection
+            </button>
+
+          </div>
+
+
+          <!-- HERO -->
+
+          <div class="hero">
+
+            <div class="hero-content">
+
+              <div class="hero-label">
+                TEAM GREEN · #2
+              </div>
+
+              <h2>
+                Small actions.
+                <br>
+                <span>Circular value.</span>
+              </h2>
+
+              <p>
+                This week your team has collected
+                <strong>42.6 KG</strong>
+                of recyclable material.
+              </p>
+
+
+              <button
+                class="btn hero-btn"
+                data-page-link="team"
+              >
+                View team progress →
+              </button>
+
+            </div>
+
+
+            <div class="goal-circle">
+
+              <div>
+
+                <strong>
+                  85%
+                </strong>
+
+                <span>
+                  weekly goal
+                </span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+
+          <!-- STAT CARDS -->
+
+          <div class="stats-grid">
+
+            <div class="stat-card">
+
+              <div class="stat-header">
+                <span>
+                  My contribution
+                </span>
+
+                <b>
+                  ↗ 14%
+                </b>
+              </div>
+
+              <strong>
+                42.6
+                <small>KG</small>
+              </strong>
+
+              <p>
+                This month
+              </p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+              <div class="stat-header">
+                <span>
+                  Eco points
+                </span>
+
+                <b>
+                  +180
+                </b>
+              </div>
+
+              <strong>
+                840
+              </strong>
+
+              <p>
+                Level 4 · Green Starter
+              </p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+              <div class="stat-header">
+                <span>
+                  Team rank
+                </span>
+
+                <b>
+                  #2
+                </b>
+              </div>
+
+              <strong>
+                320
+                <small>KG</small>
+              </strong>
+
+              <p>
+                Team Green collected
+              </p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+              <div class="stat-header">
+                <span>
+                  Impact value
+                </span>
+
+                <b>
+                  Estimated
+                </b>
+              </div>
+
+              <strong class="money">
+                EGP 1.9K
+              </strong>
+
+              <p>
+                Recovered material value
+              </p>
+
+            </div>
+
+          </div>
+
+
+
+          <!-- TWO COLUMNS -->
+
+          <div class="grid-two">
+
+
+            <!-- CHART -->
+
+            <div class="panel">
+
+              <div class="panel-header">
+
+                <div>
+
+                  <h3>
+                    Weekly collection
+                  </h3>
+
+                  <p>
+                    Team Green · August
+                  </p>
+
+                </div>
+
+                <select>
+                  <option>
+                    This week
+                  </option>
+
+                  <option>
+                    This month
+                  </option>
+                </select>
+
+              </div>
+
+
+              <div class="chart">
+
+                <div class="chart-labels">
+
+                  <span>60</span>
+                  <span>45</span>
+                  <span>30</span>
+                  <span>15</span>
+                  <span>0</span>
+
+                </div>
+
+
+                <div class="bars">
+
+                  <div class="bar-item">
+                    <div class="bar" style="height:45%"></div>
+                    <small>Sat</small>
+                  </div>
+
+                  <div class="bar-item">
+                    <div class="bar" style="height:60%"></div>
+                    <small>Sun</small>
+                  </div>
+
+                  <div class="bar-item">
+                    <div class="bar" style="height:38%"></div>
+                    <small>Mon</small>
+                  </div>
+
+                  <div class="bar-item">
+                    <div class="bar" style="height:76%"></div>
+                    <small>Tue</small>
+                  </div>
+
+                  <div class="bar-item">
+                    <div class="bar" style="height:52%"></div>
+                    <small>Wed</small>
+                  </div>
+
+                  <div class="bar-item">
+                    <div class="bar active-bar" style="height:88%"></div>
+                    <small>Thu</small>
+                  </div>
+
+                  <div class="bar-item">
+                    <div class="bar light-bar" style="height:15%"></div>
+                    <small>Fri</small>
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+
+            <!-- TASK -->
+
+            <div class="panel">
+
+              <div class="panel-header">
+
+                <div>
+
+                  <h3>
+                    Next task
+                  </h3>
+
+                  <p>
+                    Assigned by Team Leader
+                  </p>
+
+                </div>
+
+                <span class="badge orange">
+                  Today
+                </span>
+
+              </div>
+
+
+              <div class="task">
+
+                <div class="task-icon">
+                  ♻
+                </div>
+
+                <div>
+
+                  <strong>
+                    Collect paper waste
+                  </strong>
+
+                  <p>
+                    Collection Point · CP-03
+                  </p>
+
+                  <small>
+                    Due today · 4:00 PM
+                  </small>
+
+                </div>
+
+              </div>
+
+
+              <button
+                class="btn btn-primary btn-full"
+                data-page-link="collection"
+              >
+                Start task
+              </button>
+
+            </div>
+
+          </div>
+
+
+
+          <!-- SECOND ROW -->
+
+          <div class="grid-two">
+
+
+            <!-- COMPOSITION -->
+
+            <div class="panel">
+
+              <div class="panel-header">
+
+                <div>
+
+                  <h3>
+                    Waste composition
+                  </h3>
+
+                  <p>
+                    Collected by Team Green
+                  </p>
+
+                </div>
+
+              </div>
+
+
+              <div class="composition">
+
+                <div class="donut">
+
+                  <div>
+
+                    <strong>
+                      42.6
+                    </strong>
+
+                    <small>
+                      KG
+                    </small>
+
+                  </div>
+
+                </div>
+
+
+                <div class="legend">
+
+                  <div>
+                    <i class="dot paper"></i>
+                    <span>Paper</span>
+                    <b>52%</b>
+                  </div>
+
+                  <div>
+                    <i class="dot plastic"></i>
+                    <span>Plastic</span>
+                    <b>28%</b>
+                  </div>
+
+                  <div>
+                    <i class="dot metal"></i>
+                    <span>Metal</span>
+                    <b>12%</b>
+                  </div>
+
+                  <div>
+                    <i class="dot other"></i>
+                    <span>Other</span>
+                    <b>8%</b>
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+
+            <!-- ACTIVITY -->
+
+            <div class="panel">
+
+              <div class="panel-header">
+
+                <div>
+
+                  <h3>
+                    Recent activity
+                  </h3>
+
+                  <p>
+                    Latest actions from your team
+                  </p>
+
+                </div>
+
+              </div>
+
+
+              <div class="activity">
+
+                <div class="activity-row">
+
+                  <div class="activity-icon green">
+                    ✓
+                  </div>
+
+                  <div>
+                    <strong>
+                      Collection verified
+                    </strong>
+
+                    <small>
+                      5.4 KG paper · You
+                    </small>
+                  </div>
+
+                  <time>
+                    12m
+                  </time>
+
+                </div>
+
+
+                <div class="activity-row">
+
+                  <div class="activity-icon blue">
+                    ✦
+                  </div>
+
+                  <div>
+                    <strong>
+                      AI classification
+                    </strong>
+
+                    <small>
+                      Paper · 96.4% confidence
+                    </small>
+                  </div>
+
+                  <time>
+                    31m
+                  </time>
+
+                </div>
+
+
+                <div class="activity-row">
+
+                  <div class="activity-icon orange">
+                    ★
+                  </div>
+
+                  <div>
+                    <strong>
+                      +50 Eco Points
+                    </strong>
+
+                    <small>
+                      Weekly team challenge
+                    </small>
+                  </div>
+
+                  <time>
+                    1h
+                  </time>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             COLLECTION
+        ========================== -->
+
+        <section
+          class="page"
+          id="collection"
+        >
+
+          <div class="page-header">
+
+            <div>
+
+              <div class="eyebrow">
+                FIELD OPERATION
+              </div>
+
+              <h1>
+                Record collection
+              </h1>
+
+              <p>
+                Every verified collection updates your team impact.
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <div class="grid-two">
+
+
+            <div class="panel">
+
+              <div class="panel-header">
+
+                <div>
+
+                  <h3>
+                    New collection
+                  </h3>
+
+                  <p>
+                    Step 1 · Enter collection details
+                  </p>
+
+                </div>
+
+                <span class="step">
+                  01 / 02
+                </span>
+
+              </div>
+
+
+              <label>
+                Waste type
+              </label>
+
+
+              <div class="choice-grid" id="wasteChoices">
+
+                <button
+                  class="choice active"
+                  data-type="Paper"
+                >
+                  <span>▤</span>
+                  Paper
+                </button>
+
+                <button
+                  class="choice"
+                  data-type="Plastic"
+                >
+                  <span>◇</span>
+                  Plastic
+                </button>
+
+                <button
+                  class="choice"
+                  data-type="Metal"
+                >
+                  <span>▣</span>
+                  Metal
+                </button>
+
+                <button
+                  class="choice"
+                  data-type="Other"
+                >
+                  <span>◌</span>
+                  Other
+                </button>
+
+              </div>
+
+
+              <label>
+                Collection point
+              </label>
+
+              <select id="collectionPoint">
+
+                <option>
+                  CP-03 · Student Activity Area
+                </option>
+
+                <option>
+                  CP-01 · Main Entrance
+                </option>
+
+                <option>
+                  CP-02 · Cafeteria
+                </option>
+
+              </select>
+
+
+              <div class="input-row">
+
+                <div>
+
+                  <label>
+                    Weight
+                  </label>
+
+                  <div class="unit-input">
+
+                    <input
+                      id="weight"
+                      type="number"
+                      value="5.4"
+                      min="0.1"
+                      step="0.1"
+                    >
+
+                    <span>
+                      KG
+                    </span>
+
+                  </div>
+
+                </div>
+
+
+                <div>
+
+                  <label>
+                    Team
+                  </label>
+
+                  <select id="teamSelect">
+
+                    <option>
+                      Team Green
+                    </option>
+
+                    <option>
+                      Team Impact
+                    </option>
+
+                    <option>
+                      Team Future
+                    </option>
+
+                  </select>
+
+                </div>
+
+              </div>
+
+
+              <label>
+                Proof image
+              </label>
+
+              <button
+                class="upload"
+                id="upload"
+              >
+
+                <span>
+                  ＋
+                </span>
+
+                <div>
+
+                  <strong>
+                    Upload a photo
+                  </strong>
+
+                  <small>
+                    JPG or PNG · max 5 MB
+                  </small>
+
+                </div>
+
+              </button>
+
+
+              <button
+                class="btn btn-primary btn-full large-btn"
+                id="submitCollection"
+              >
+                Submit collection
+              </button>
+
+
+              <div
+                class="success hidden"
+                id="successMessage"
+              >
+                ✓ Collection submitted successfully.
+              </div>
+
+            </div>
+
+
+
+            <!-- QR -->
+
+            <div class="panel qr-panel">
+
+              <div class="panel-header">
+
+                <div>
+
+                  <h3>
+                    Collection point
+                  </h3>
+
+                  <p>
+                    Scan to verify location
+                  </p>
+
+                </div>
+
+                <span class="badge green">
+                  Active
+                </span>
+
+              </div>
+
+
+              <div class="qr">
+                ECO
+              </div>
+
+
+              <h2>
+                CP-03
+              </h2>
+
+              <p>
+                Student Activity Area
+              </p>
+
+
+              <div class="location">
+                <span></span>
+                Open · Last verified 12 min ago
+              </div>
+
+
+              <div class="map-placeholder">
+
+                <strong>
+                  IMAGE PLACEHOLDER
+                </strong>
+
+                <small>
+                  Replace with your campus map.
+                </small>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             AI
+        ========================== -->
+
+        <section
+          class="page"
+          id="ai"
+        >
+
+          <div class="page-header">
+
+            <div>
+
+              <div class="eyebrow">
+                SMART FEATURE
+              </div>
+
+              <h1>
+                AI Waste Classifier
+              </h1>
+
+              <p>
+                Computer vision recommends the correct waste stream.
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <div class="grid-two">
+
+
+            <div class="panel">
+
+              <div class="panel-header">
+
+                <div>
+
+                  <h3>
+                    Waste image
+                  </h3>
+
+                  <p>
+                    Demo mode · AI API not connected
+                  </p>
+
+                </div>
+
+                <span class="badge green">
+                  Demo
+                </span>
+
+              </div>
+
+
+              <div class="ai-upload">
+
+                <div class="ai-icon">
+                  ✦
+                </div>
+
+                <strong>
+                  IMAGE PLACEHOLDER
+                </strong>
+
+                <p>
+                  Replace this area with your real camera or image upload.
+                </p>
+
+                <button
+                  class="btn btn-secondary"
+                  id="analyzeButton"
+                >
+                  Analyze demo image
+                </button>
+
+              </div>
+
+            </div>
+
+
+
+            <div class="panel">
+
+              <div class="panel-header">
+
+                <div>
+
+                  <h3>
+                    Classification result
+                  </h3>
+
+                  <p>
+                    AI recommendation
+                  </p>
+
+                </div>
+
+              </div>
+
+
+              <div
+                class="ai-result"
+                id="aiResult"
+              >
+
+                <div class="waiting-icon">
+                  ✦
+                </div>
+
+                <h3>
+                  Waiting for image
+                </h3>
+
+                <p>
+                  Analyze a waste image to see the classification result.
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="ai-flow">
+
+            <div>
+              <span>01</span>
+              <strong>Camera / Image</strong>
+              <small>Visual input</small>
+            </div>
+
+            <b>→</b>
+
+            <div>
+              <span>02</span>
+              <strong>AI Model</strong>
+              <small>Classification</small>
+            </div>
+
+            <b>→</b>
+
+            <div>
+              <span>03</span>
+              <strong>Waste Type</strong>
+              <small>96.4% confidence</small>
+            </div>
+
+            <b>→</b>
+
+            <div>
+              <span>04</span>
+              <strong>Correct Stream</strong>
+              <small>Collection point</small>
+            </div>
+
+          </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             TEAM
+        ========================== -->
+
+        <section
+          class="page"
+          id="team"
+        >
+
+          <div class="page-header">
+
+            <div>
+
+              <div class="eyebrow">
+                YOUR TEAM
+              </div>
+
+              <h1>
+                Team Green
+              </h1>
+
+              <p>
+                12 members · 320 KG collected this month.
+              </p>
+
+            </div>
+
+            <button class="btn btn-secondary">
+              Invite member
+            </button>
+
+          </div>
+
+
+          <div class="team-header panel">
+
+            <div class="team-logo">
+              G
+            </div>
+
+            <div class="team-info">
+
+              <h2>
+                Team Green
+              </h2>
+
+              <p>
+                Turning student action into circular value.
+              </p>
+
+
+              <div class="team-tags">
+
+                <span>
+                  12 members
+                </span>
+
+                <span>
+                  Rank #2
+                </span>
+
+                <span>
+                  Active
+                </span>
+
+              </div>
+
+            </div>
+
+
+            <div class="team-progress">
+
+              <strong>
+                320 KG
+              </strong>
+
+              <small>
+                of 380 KG monthly goal
+              </small>
+
+              <div class="progress">
+                <i style="width:84%"></i>
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="grid-two">
+
+            <div class="panel">
+
+              <div class="panel-header">
+
+                <div>
+
+                  <h3>
+                    Team members
+                  </h3>
+
+                  <p>
+                    Contribution this month
+                  </p>
+
+                </div>
+
+              </div>
+
+
+              <div class="members">
+
+                <div class="member">
+
+                  <div class="avatar">
+                    K
+                  </div>
+
+                  <div>
+                    <strong>
+                      Karim Abdelkarim
+                    </strong>
+
+                    <small>
+                      Member · 42.6 KG
+                    </small>
+                  </div>
+
+                  <b>
+                    840 pts
+                  </b>
+
+                </div>
+
+
+                <div class="member">
+
+                  <div class="avatar gray">
+                    A
+                  </div>
+
+                  <div>
+                    <strong>
+                      Ahmed Hassan
+                    </strong>
+
+                    <small>
+                      Leader · 58.2 KG
+                    </small>
+                  </div>
+
+                  <b>
+                    1,120 pts
+                  </b>
+
+                </div>
+
+
+                <div class="member">
+
+                  <div class="avatar gray">
+                    M
+                  </div>
+
+                  <div>
+                    <strong>
+                      Mostafa Ali
+                    </strong>
+
+                    <small>
+                      Member · 41.8 KG
+                    </small>
+                  </div>
+
+                  <b>
+                    760 pts
+                  </b>
+
+                </div>
+
+
+                <div class="member">
+
+                  <div class="avatar gray">
+                    S
+                  </div>
+
+                  <div>
+                    <strong>
+                      Salma Mohamed
+                    </strong>
+
+                    <small>
+                      Member · 37.5 KG
+                    </small>
+                  </div>
+
+                  <b>
+                    690 pts
+                  </b>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+
+            <div class="panel">
+
+              <div class="panel-header">
+
+                <div>
+
+                  <h3>
+                    Team challenge
+                  </h3>
+
+                  <p>
+                    Collect 380 KG this month
+                  </p>
+
+                </div>
+
+                <span class="badge orange">
+                  6 days left
+                </span>
+
+              </div>
+
+
+              <div class="challenge-number">
+                320
+                <small>
+                  / 380 KG
+                </small>
+              </div>
+
+
+              <div class="progress big-progress">
+                <i style="width:84%"></i>
+              </div>
+
+
+              <p class="muted">
+                60 KG remaining to complete the challenge.
+              </p>
+
+
+              <button
+                class="btn btn-primary btn-full"
+                data-page-link="collection"
+              >
+                Contribute now
+              </button>
+
+            </div>
+
+          </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             LEADERBOARD
+        ========================== -->
+
+        <section
+          class="page"
+          id="leaderboard"
+        >
+
+          <div class="page-header">
+
+            <div>
+
+              <div class="eyebrow">
+                CAMPUS CHALLENGE
+              </div>
+
+              <h1>
+                Team leaderboard
+              </h1>
+
+              <p>
+                Competition creates participation. Participation creates impact.
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <div class="leaderboard panel">
+
+            <div class="leader-head">
+
+              <span>#</span>
+              <span>Team</span>
+              <span>Members</span>
+              <span>Collected</span>
+              <span>Recovery</span>
+              <span>Points</span>
+
+            </div>
+
+
+            <div class="leader-row">
+
+              <b>01</b>
+
+              <div class="leader-team">
+                <div class="team-dot">
+                  I
+                </div>
+
+                <strong>
+                  Team Impact
+                </strong>
+              </div>
+
+              <span>11</span>
+              <strong>410 KG</strong>
+              <span>81%</span>
+              <strong>3,240</strong>
+
+            </div>
+
+
+            <div class="leader-row current">
+
+              <b>02</b>
+
+              <div class="leader-team">
+                <div class="team-dot green">
+                  G
+                </div>
+
+                <strong>
+                  Team Green
+                </strong>
+              </div>
+
+              <span>12</span>
+              <strong>320 KG</strong>
+              <span>78%</span>
+              <strong>2,890</strong>
+
+            </div>
+
+
+            <div class="leader-row">
+
+              <b>03</b>
+
+              <div class="leader-team">
+                <div class="team-dot blue">
+                  F
+                </div>
+
+                <strong>
+                  Team Future
+                </strong>
+              </div>
+
+              <span>9</span>
+              <strong>275 KG</strong>
+              <span>72%</span>
+              <strong>2,510</strong>
+
+            </div>
+
+
+            <div class="leader-row">
+
+              <b>04</b>
+
+              <div class="leader-team">
+                <div class="team-dot purple">
+                  R
+                </div>
+
+                <strong>
+                  Team Reborn
+                </strong>
+              </div>
+
+              <span>8</span>
+              <strong>241 KG</strong>
+              <span>69%</span>
+              <strong>2,180</strong>
+
+            </div>
+
+
+            <div class="leader-row">
+
+              <b>05</b>
+
+              <div class="leader-team">
+                <div class="team-dot orange">
+                  C
+                </div>
+
+                <strong>
+                  Team Circular
+                </strong>
+              </div>
+
+              <span>7</span>
+              <strong>198 KG</strong>
+              <span>66%</span>
+              <strong>1,920</strong>
+
+            </div>
+
+          </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             PROCESS
+        ========================== -->
+
+        <section
+          class="page"
+          id="process"
+        >
+
+          <div class="page-header">
+
+            <div>
+
+              <div class="eyebrow">
+                THE ECOSYSTEM
+              </div>
+
+              <h1>
+                From waste to value
+              </h1>
+
+              <p>
+                EcoLoop connects every step of the circular process.
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <div class="process-grid">
+
+            <div class="process-card active">
+              <span>01</span>
+              <strong>Separate</strong>
+              <small>Students identify materials at source.</small>
+            </div>
+
+            <div class="arrow">→</div>
+
+            <div class="process-card">
+              <span>02</span>
+              <strong>Collect</strong>
+              <small>Teams collect and verify materials.</small>
+            </div>
+
+            <div class="arrow">→</div>
+
+            <div class="process-card">
+              <span>03</span>
+              <strong>Sort</strong>
+              <small>Materials are separated by type.</small>
+            </div>
+
+            <div class="arrow">→</div>
+
+            <div class="process-card">
+              <span>04</span>
+              <strong>Process</strong>
+              <small>Priority streams enter recovery.</small>
+            </div>
+
+            <div class="arrow">→</div>
+
+            <div class="process-card">
+              <span>05</span>
+              <strong>Recover</strong>
+              <small>Materials become new products.</small>
+            </div>
+
+            <div class="arrow">→</div>
+
+            <div class="process-card">
+              <span>06</span>
+              <strong>Monitor</strong>
+              <small>Data measures the impact.</small>
+            </div>
+
+          </div>
+
+
+          <div class="paper-flow panel">
+
+            <div>
+              <span>INPUT</span>
+              <strong>500 KG</strong>
+              <small>Waste paper</small>
+            </div>
+
+            <b>→</b>
+
+            <div>
+              <span>SORTING</span>
+              <strong>465 KG</strong>
+              <small>Usable material</small>
+            </div>
+
+            <b>→</b>
+
+            <div>
+              <span>PROCESSING</span>
+              <strong>420 KG</strong>
+              <small>Pulp & molding</small>
+            </div>
+
+            <b>→</b>
+
+            <div class="output">
+              <span>OUTPUT</span>
+              <strong>390 KG</strong>
+              <small>Recovered material</small>
+            </div>
+
+          </div>
+
+
+          <div class="image-grid">
+
+            <div class="image-placeholder">
+              <strong>IMAGE PLACEHOLDER</strong>
+              <small>Recovery unit photo</small>
+            </div>
+
+            <div class="image-placeholder">
+              <strong>IMAGE PLACEHOLDER</strong>
+              <small>Recycled products</small>
+            </div>
+
+            <div class="image-placeholder">
+              <strong>IMAGE PLACEHOLDER</strong>
+              <small>Student sorting station</small>
+            </div>
+
+          </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             IMPACT
+        ========================== -->
+
+        <section
+          class="page"
+          id="impact"
+        >
+
+          <div class="page-header">
+
+            <div>
+
+              <div class="eyebrow">
+                MEASURABLE IMPACT
+              </div>
+
+              <h1>
+                EcoLoop impact
+              </h1>
+
+              <p>
+                Every kilogram is converted into a measurable outcome.
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <div class="impact-grid">
+
+            <div class="impact-card green-card">
+
+              <span>
+                ENVIRONMENTAL
+              </span>
+
+              <strong>
+                1,250 KG
+              </strong>
+
+              <p>
+                Waste collected through the student pilot.
+              </p>
+
+            </div>
+
+
+            <div class="impact-card dark-card">
+
+              <span>
+                ECONOMIC
+              </span>
+
+              <strong>
+                EGP 12.4K
+              </strong>
+
+              <p>
+                Preliminary estimated value of recovered materials.
+              </p>
+
+            </div>
+
+
+            <div class="impact-card light-card">
+
+              <span>
+                EDUCATIONAL
+              </span>
+
+              <strong>
+                42
+              </strong>
+
+              <p>
+                Students actively participating in the pilot.
+              </p>
+
+            </div>
+
+
+            <div class="impact-card white-card">
+
+              <span>
+                OPERATIONAL
+              </span>
+
+              <strong>
+                6
+              </strong>
+
+              <p>
+                Active student teams with measurable performance.
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <div class="panel">
+
+            <div class="panel-header">
+
+              <div>
+
+                <h3>
+                  Pilot KPIs
+                </h3>
+
+                <p>
+                  Preliminary demo values · replace with actual pilot data.
+                </p>
+
+              </div>
+
+            </div>
+
+
+            <div class="kpi-grid">
+
+              <div>
+                <small>
+                  Recovery rate
+                </small>
+
+                <strong>
+                  73.6%
+                </strong>
+
+                <div class="progress">
+                  <i style="width:73.6%"></i>
+                </div>
+              </div>
+
+
+              <div>
+                <small>
+                  Waste diversion
+                </small>
+
+                <strong>
+                  68.4%
+                </strong>
+
+                <div class="progress">
+                  <i style="width:68.4%"></i>
+                </div>
+              </div>
+
+
+              <div>
+                <small>
+                  Student participation
+                </small>
+
+                <strong>
+                  61%
+                </strong>
+
+                <div class="progress">
+                  <i style="width:61%"></i>
+                </div>
+              </div>
+
+
+              <div>
+                <small>
+                  Contamination
+                </small>
+
+                <strong>
+                  8.2%
+                </strong>
+
+                <div class="progress warning">
+                  <i style="width:8.2%"></i>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             ADMIN
+        ========================== -->
+
+        <section
+          class="page"
+          id="admin"
+        >
+
+          <div class="page-header">
+
+            <div>
+
+              <div class="eyebrow">
+                DEMO ROLE
+              </div>
+
+              <h1>
+                EcoLoop Admin
+              </h1>
+
+              <p>
+                System-level monitoring for the competition prototype.
+              </p>
+
+            </div>
+
+            <span class="badge green">
+              Live demo data
+            </span>
+
+          </div>
+
+
+          <div class="stats-grid">
+
+            <div class="stat-card">
+              <div class="stat-header">
+                <span>Collections today</span>
+                <b>+8</b>
+              </div>
+
+              <strong>24</strong>
+
+              <p>
+                Across all teams
+              </p>
+            </div>
+
+
+            <div class="stat-card">
+              <div class="stat-header">
+                <span>Pending verification</span>
+                <b>Needs action</b>
+              </div>
+
+              <strong>7</strong>
+
+              <p>
+                Team leader review
+              </p>
+            </div>
+
+
+            <div class="stat-card">
+              <div class="stat-header">
+                <span>Active students</span>
+                <b>+6 today</b>
+              </div>
+
+              <strong>42</strong>
+
+              <p>
+                Registered participants
+              </p>
+            </div>
+
+
+            <div class="stat-card">
+              <div class="stat-header">
+                <span>Recovery output</span>
+                <b>↑ 9%</b>
+              </div>
+
+              <strong>390 KG</strong>
+
+              <p>
+                This pilot cycle
+              </p>
+            </div>
+
+          </div>
+
+
+          <div class="grid-two">
+
+            <div class="panel">
+
+              <div class="panel-header">
+
+                <div>
+
+                  <h3>
+                    Pending collections
+                  </h3>
+
+                  <p>
+                    Awaiting team leader verification
+                  </p>
+
+                </div>
+
+              </div>
+
+
+              <div class="admin-list">
+
+                <div>
+                  <strong>CL-1082</strong>
+                  <span>Team Green · 5.4 KG Paper</span>
+                  <button class="verify">Verify</button>
+                </div>
+
+                <div>
+                  <strong>CL-1081</strong>
+                  <span>Team Impact · 8.1 KG Plastic</span>
+                  <button class="verify">Verify</button>
+                </div>
+
+                <div>
+                  <strong>CL-1079</strong>
+                  <span>Team Future · 3.2 KG Paper</span>
+                  <button class="verify">Verify</button>
+                </div>
+
+              </div>
+
+            </div>
+
+
+            <div class="panel">
+
+              <div class="panel-header">
+
+                <div>
+
+                  <h3>
+                    System alerts
+                  </h3>
+
+                  <p>
+                    Operational notifications
+                  </p>
+
+                </div>
+
+              </div>
+
+
+              <div class="alerts">
+
+                <div>
+                  <i class="orange-dot"></i>
+
+                  <div>
+                    <strong>
+                      CP-03 nearing capacity
+                    </strong>
+
+                    <small>
+                      Estimated 82% full · review in 2h
+                    </small>
+                  </div>
+                </div>
+
+
+                <div>
+                  <i class="green-dot"></i>
+
+                  <div>
+                    <strong>
+                      Weekly challenge on track
+                    </strong>
+
+                    <small>
+                      Teams collected 1.25T this month
+                    </small>
+                  </div>
+                </div>
+
+
+                <div>
+                  <i class="blue-dot"></i>
+
+                  <div>
+                    <strong>
+                      AI classifier active
+                    </strong>
+
+                    <small>
+                      12 classifications today
+                    </small>
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </section>
+
+      </div>
+
+    </main>
+
+  </div>
+
+
+  <!-- TOAST -->
+
+  <div
+    class="toast"
+    id="toast"
+  ></div>
+
+
+  <script src="app.js"></script>
+
+</body>
+</html>
